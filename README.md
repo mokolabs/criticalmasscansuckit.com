@@ -16,11 +16,8 @@ should happen automatically from the `.ruby-version` file)
 ### Launch the app
 1. Run `bundle exec foreman start` to launch the app.
 
-## Deploy the app
-The app is hosted on a dokku-managed droplet on Digital Ocean.
-
-1. `git remote add droplet dokku@droplet.mokolabs.com:criticalmasscansuckit` to add droplet remote
-2. `git push droplet master` to deploy the changes
+## Hosting
+This app isn't deployed anywhere, and the domain no longer resolves. It used to run on the dokku droplet at droplet.mokolabs.com, which no longer hosts it.
 
 ## Notes
 
